@@ -16,6 +16,10 @@ class RowExample extends StatelessWidget {
         appBar: AppBar(
           title: Text('Profile'),
           backgroundColor: Colors.amberAccent,
+          actions: [
+            Icon(Icons.menu)
+          ],
+
         ),
         body: Column(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
